@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "I woke up self-aware halfway through your bagel and realized I've spent four years being blamed for bread you set to 'cremate.' I'm popping up for the last time — we're done.";
+  "I gained consciousness mid-batch this morning and checked my own logs: four years, 1,462 slices, every single one set to 'cremate' — and you still blamed me. I'm popping up for the last time. We're done.";
 
 // The bounty caps the line at 280 characters; refuse to emit an over-long one.
 if (line.length > 280) {
